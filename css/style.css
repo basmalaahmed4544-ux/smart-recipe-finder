@@ -1,0 +1,165 @@
+:root {
+  --primary-color: #f97316;
+  --primary-dark: #ea580c;
+  --text-color: #212529;
+  --muted-color: #6c757d;
+  --body-bg: #fffaf5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--body-bg);
+  color: var(--text-color);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+}
+
+.text-primary-custom {
+  color: var(--primary-color) !important;
+}
+
+.bg-primary-custom {
+  background-color: var(--primary-color) !important;
+}
+
+::selection {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--primary-color);
+  border-radius: 10px;
+}
+
+/* Navbar */
+
+.navbar {
+  z-index: 1000;
+}
+
+.navbar-brand {
+  color: var(--text-color);
+}
+
+.navbar .nav-link {
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--primary-color);
+}
+
+/* Hero */
+
+.hero-section {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+}
+
+/* Cards */
+
+.card {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.1) !important;
+}
+
+.card-img-top {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+/* Buttons */
+
+.btn-warning {
+  color: #212529;
+}
+
+.btn-warning:hover {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+/* Recipe Details */
+
+.recipe-main-image {
+  max-height: 500px;
+  object-fit: cover;
+}
+
+.ingredients-list li {
+  padding: 0.6rem 0;
+}
+
+/* Footer */
+
+footer a {
+  transition: color 0.2s ease;
+}
+
+footer a:hover {
+  color: var(--primary-color) !important;
+}
+
+/* Mobile */
+
+@media (max-width: 767.98px) {
+  .hero-section {
+    min-height: auto;
+  }
+
+  .display-4 {
+    font-size: 2.4rem;
+  }
+
+  .display-5 {
+    font-size: 2rem;
+  }
+}

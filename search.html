@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Search for delicious recipes and discover new meals."
+  >
+
+  <title>Search - Smart Recipe Finder</title>
+
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+  >
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header id="navbar"></header>
+
+<main>
+
+  <section class="py-5">
+    <div class="container">
+
+      <div class="text-center">
+
+        <span class="badge text-bg-warning px-3 py-2 mb-3">
+          <i class="bi bi-search me-1"></i>
+          Find Your Meal
+        </span>
+
+        <h1 id="search-page-title" class="display-5 fw-bold mb-3">
+          Search Recipes
+        </h1>
+
+        <p id="search-page-description" class="text-secondary mb-4">
+          Discover delicious recipes and find your next favorite meal.
+        </p>
+
+        <form
+          id="search-form"
+          class="mx-auto"
+          style="max-width: 700px"
+        >
+          <div class="input-group input-group-lg">
+
+            <input
+              type="search"
+              id="search-input"
+              class="form-control"
+              placeholder="Search for a recipe..."
+              aria-label="Search for a recipe"
+            >
+
+            <button type="submit" class="btn btn-warning px-4">
+              <i class="bi bi-search me-1"></i>
+              Search
+            </button>
+
+          </div>
+        </form>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="pb-5">
+    <div class="container">
+
+      <div
+        id="search-results"
+        class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4"
+      ></div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer id="footer"></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/api.js"></script>
+<script src="js/components.js"></script>
+<script src="js/search.js"></script>
+
+</body>
+</html>

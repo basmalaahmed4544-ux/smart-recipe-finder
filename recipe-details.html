@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="View recipe details, ingredients, instructions and more."
+  >
+
+  <title>Recipe Details - Smart Recipe Finder</title>
+
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+  >
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header id="navbar"></header>
+
+<main>
+
+  <section class="py-5">
+    <div class="container">
+
+      <div id="recipe-details">
+
+        <div class="text-center py-5">
+
+          <div class="spinner-border text-warning" role="status">
+            <span class="visually-hidden">
+              Loading...
+            </span>
+          </div>
+
+          <p class="text-secondary mt-3">
+            Loading recipe...
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer id="footer"></footer>
+
+<!-- Meal Planner Modal -->
+<div
+  class="modal fade"
+  id="mealPlannerModal"
+  tabindex="-1"
+  aria-labelledby="mealPlannerModalLabel"
+  aria-hidden="true"
+>
+  <div class="modal-dialog modal-dialog-centered">
+
+    <div class="modal-content border-0 rounded-4 shadow">
+
+      <div class="modal-header border-0">
+
+        <h5 class="modal-title fw-bold" id="mealPlannerModalLabel">
+          <i class="bi bi-calendar-plus text-warning me-2"></i>
+          Add to Meal Planner
+        </h5>
+
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="modal"
+          aria-label="Close"
+        ></button>
+
+      </div>
+
+      <div class="modal-body">
+
+        <p class="text-secondary">
+          Choose a day for this meal:
+        </p>
+
+        <label
+          for="planner-day"
+          class="form-label fw-semibold"
+        >
+          Select Day
+        </label>
+
+        <select id="planner-day" class="form-select">
+
+          <option value="" selected disabled>
+            Choose a day...
+          </option>
+
+          <option value="Monday">Monday</option>
+          <option value="Tuesday">Tuesday</option>
+          <option value="Wednesday">Wednesday</option>
+          <option value="Thursday">Thursday</option>
+          <option value="Friday">Friday</option>
+          <option value="Saturday">Saturday</option>
+          <option value="Sunday">Sunday</option>
+
+        </select>
+
+        <div id="planner-modal-message" class="mt-3"></div>
+
+      </div>
+
+      <div class="modal-footer border-0">
+
+        <button
+          type="button"
+          class="btn btn-secondary"
+          data-bs-dismiss="modal"
+        >
+          Cancel
+        </button>
+
+        <button
+          type="button"
+          id="confirm-planner-btn"
+          class="btn btn-warning"
+        >
+          <i class="bi bi-calendar-plus me-1"></i>
+          Add Meal
+        </button>
+
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/api.js"></script>
+<script src="js/components.js"></script>
+<script src="js/recipe-details.js"></script>
+
+</body>
+</html>
